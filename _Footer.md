@@ -21,3 +21,7 @@ G --> H[Go Development Container]
 B -->|Dev Containers| H
 
 H --> I[项目代码运行环境]
+```
+# 3.环境配置流程
+## 3.1 Git安装流程
+### （1）进入```https://git-scm.com/downloads```，下载
