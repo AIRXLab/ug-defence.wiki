@@ -25,48 +25,25 @@ H --> I[项目代码运行环境]
 # 3.环境配置流程
 ## 3.1 Git安装流程
 
-本项目使用Git作为底层版本控制工具，使所有成员能够按照统一的流程进行代码提交、更新和协作。
+## 本项目使用Git作为底层版本控制工具，使所有成员能够按照统一的流程进行代码提交、更新和协作。
 
 
 ## 下载地址 https://git-scm.com/downloads
-选择：Git for Windows / x64 Setup
+## 选择：Git for Windows / x64 Setup
 
-安装过程中大部分保持默认。
+## 安装过程中大部分保持默认。
 
 ## 需要修改的选项：
 
 ## 默认编辑器
 
-选择：
-
-```
-Use Visual Studio Code as Git's default editor
-```
-
-原因：
-
-让 Git 默认使用 VS Code 编辑提交信息。
+## 选择：Use Visual Studio Code as Git's default editor，让 Git 默认使用 VS Code 编辑提交信息。
 
 
 ---
 
 ## PATH配置
-
-选择：
-
-```
-Git from the command line and also from 3rd-party software
-```
-
-原因：
-
-允许：
-
-- CMD
-- VS Code Terminal
-- 第三方工具
-
-直接调用 Git 命令。
+## 选择：Git from the command line and also from 3rd-party software，作用为允许CMD，VS Code Terminal，第三方工具等直接调用 Git 命令。
 
 
 ---
