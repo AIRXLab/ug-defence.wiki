@@ -1,5 +1,5 @@
 # 1.项目开发环境介绍
-### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;本项目中，Windows作为基础操作系统，负责运行开发工具；WSL2提供Linux内核支持，使Windows能够运行Linux环境；Ubuntu作为主要开发环境，负责执行Linux相关命令；Docker负责创建和管理开发容器，将Go环境以及项目依赖统一封装；VS Code通过Dev Containers插件连接Docker容器，使开发者可以直接在容器内部进行代码编写、调试和运行。整个环境搭建的目标是让所有开发成员拥有一致的开发环境，避免由于操作系统、软件版本、依赖环境不同导致项目无法运行的问题。同时，通过容器化技术将项目运行所需的软件环境进行统一管理，使开发环境更加接近实际服务器环境，提高项目开发和部署的稳定性。
+## &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;本项目中，Windows作为基础操作系统，负责运行开发工具；WSL2提供Linux内核支持，使Windows能够运行Linux环境；Ubuntu作为主要开发环境，负责执行Linux相关命令；Docker负责创建和管理开发容器，将Go环境以及项目依赖统一封装；VS Code通过Dev Containers插件连接Docker容器，使开发者可以直接在容器内部进行代码编写、调试和运行。整个环境搭建的目标是让所有开发成员拥有一致的开发环境，避免由于操作系统、软件版本、依赖环境不同导致项目无法运行的问题。同时，通过容器化技术将项目运行所需的软件环境进行统一管理，使开发环境更加接近实际服务器环境，提高项目开发和部署的稳定性。
 # 2.环境整体架构
 ```mermaid
 flowchart TD
@@ -28,14 +28,14 @@ H --> I[项目代码运行环境]
 本项目使用Git作为底层版本控制工具，使所有成员能够按照统一的流程进行代码提交、更新和协作。
 
 
-### 下载地址 https://git-scm.com/downloads
+## 下载地址 https://git-scm.com/downloads
 选择：Git for Windows / x64 Setup
 
 安装过程中大部分保持默认。
 
 ## 需要修改的选项：
 
-### 默认编辑器
+## 默认编辑器
 
 选择：
 
@@ -50,7 +50,7 @@ Use Visual Studio Code as Git's default editor
 
 ---
 
-### PATH配置
+## PATH配置
 
 选择：
 
@@ -93,8 +93,8 @@ git version x.x.x
 ---
 
 ##  3.2 GitHub Desktop安装
-### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;在团队开发过程中，Git负责底层版本控制逻辑，而GitHub Desktop在Git基础上提供更加直观的操作界面。开发人员可以通过图形界面完成代码提交（Commit）、代码同步（Push/Pull）、分支创建以及仓库管理等操作。
-### 下载地址 https://desktop.github.com/
+## &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;在团队开发过程中，Git负责底层版本控制逻辑，而GitHub Desktop在Git基础上提供更加直观的操作界面。开发人员可以通过图形界面完成代码提交（Commit）、代码同步（Push/Pull）、分支创建以及仓库管理等操作。
+## 下载地址 https://desktop.github.com/
 
 
 ---
