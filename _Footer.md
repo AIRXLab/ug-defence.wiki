@@ -47,3 +47,9 @@ docker-desktop         Running    2
 go version
 ```
 ## 返回版本信息则安装成功
+---
+## 3.6 VS Code 开发环境配置
+## 在vscode中搜索并安装“dev containers”和“remote development”插件
+## remote development插件作用是使代码编辑工具vscode与WSL ubuntu，doker连接起来，使代码在linux环境中运行。VS Code只是编辑工具，真正运行代码的是Docker容器。Dev container插件是让 VS Code 进入 Docker 容器内部开发的工具。
+---
+## 至此，开发环境搭建完成。后续开发人员按照本文档完成环境配置后，即可进入项目进行开发。
