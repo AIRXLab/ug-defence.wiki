@@ -17,3 +17,33 @@ NAME            STATE       VERSION
 Ubuntu          Running     2
 ```
 ## 说明Ubuntu已经运行在WSL2环境
+
+---
+## 3.4 Docker Desktop安装
+## 下载地址 https://docs.docker.com/desktop/setup/install/windows-install/
+## （1）安装好后在桌面打开docker，选择accept，使用自己的GitHub账号登录
+## （2）登陆成功后，检查Docker Desktop是否启用了WSL2后端，点击左侧general，下拉确认WSL 2勾选
+## （3）点击左上角的设置（setting）图标，点击左侧resource，点击wsl integration，“enable”和“Ubuntu”两个选项都勾选
+## （4）点击左下角“Apply & Restart”重启docker
+
+## 测试docker是否配置成功
+## 打开cmd输入
+```bash
+wsl -l
+```
+## 返回
+```text
+NAME                   STATE      VERSION
+* Ubuntu                 Running    2
+docker-desktop         Running    2
+```
+## 则说明docker配置成功
+
+---
+## 3.5 Go语言环境
+## 下载地址 https://go.dev/dl/
+## 验证安装时打开cmd，输入：
+```bash
+go version
+```
+## 返回版本信息则安装成功
